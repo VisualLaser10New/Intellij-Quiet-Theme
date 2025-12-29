@@ -1,0 +1,12 @@
+<idea-plugin>
+    <id>com.vl10new.quietlight</id>
+    <name>Quiet Light Theme</name>
+    <version>1.0</version>
+    <vendor>Ema</vendor>
+    <description>Porting del tema Quiet Light da VS Code a IntelliJ IDEA.</description>
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="quiet_light" path="/theme/QuietLight.theme.json"/>
+    </extensions>
+</idea-plugin>

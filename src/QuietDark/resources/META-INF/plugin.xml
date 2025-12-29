@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>com.vl10new.quietdark</id>
+  <name>Quiet Dark Theme</name>
+  <version>1.1</version>
+  <vendor>Tu</vendor>
+  <description>Porting del tema Quiet Dark da VS Code a IntelliJ IDEA.</description>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="QuietDark" path="/theme/QuietDark.theme.json"/>
+  </extensions>
+  <idea-version since-build="253.29346.138"/>
+</idea-plugin>

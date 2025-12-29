@@ -1,0 +1,104 @@
+<scheme name="Quiet Light" version="142" parent_scheme="Default">
+    <metaInfo>
+        <property name="created">2024-01-01T00:00:00</property>
+        <property name="ide">Idea</property>
+        <property name="ideVersion">2023.1.0.0</property>
+    </metaInfo>
+    <colors>
+        <option name="CARET_ROW_COLOR" value="E4F6D4" />
+        <option name="CONSOLE_BACKGROUND_KEY" value="F5F5F5" />
+        <option name="GUTTER_BACKGROUND" value="F5F5F5" />
+        <option name="INDENT_GUIDE" value="d3dbcd" />
+        <option name="LINE_NUMBERS_COLOR" value="6D705B" />
+        <option name="SELECTION_BACKGROUND" value="C9D0D9" />
+        <option name="TEARLINE_COLOR" value="d3dbcd" />
+    </colors>
+    <attributes>
+        <option name="TEXT">
+            <value>
+                <option name="FOREGROUND" value="333333" />
+                <option name="BACKGROUND" value="F5F5F5" />
+            </value>
+        </option>
+        <option name="DEFAULT_KEYWORD">
+            <value>
+                <option name="FOREGROUND" value="4B69C6" />
+            </value>
+        </option>
+        <option name="DEFAULT_STRING">
+            <value>
+                <option name="FOREGROUND" value="448C27" />
+            </value>
+        </option>
+        <option name="DEFAULT_NUMBER">
+            <value>
+                <option name="FOREGROUND" value="9C5D27" />
+            </value>
+        </option>
+        <option name="DEFAULT_BLOCK_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="AAAAAA" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="DEFAULT_LINE_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="AAAAAA" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="DEFAULT_DOC_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="448C27" />
+            </value>
+        </option>
+        <option name="DEFAULT_FUNCTION_DECLARATION">
+            <value>
+                <option name="FOREGROUND" value="AA3731" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="DEFAULT_CLASS_NAME">
+            <value>
+                <option name="FOREGROUND" value="7A3E9D" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="DEFAULT_IDENTIFIER">
+            <value>
+                <option name="FOREGROUND" value="333333" />
+            </value>
+        </option>
+        <option name="DEFAULT_LOCAL_VARIABLE">
+            <value>
+                <option name="FOREGROUND" value="7A3E9D" />
+            </value>
+        </option>
+        <option name="HTML_TAG">
+            <value>
+                <option name="FOREGROUND" value="91B3E0" />
+            </value>
+        </option>
+        <option name="HTML_TAG_NAME">
+            <value>
+                <option name="FOREGROUND" value="4B69C6" />
+            </value>
+        </option>
+        <option name="HTML_ATTRIBUTE_NAME">
+            <value>
+                <option name="FOREGROUND" value="8190A0" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="CSS_PROPERTY_NAME">
+            <value>
+                <option name="FOREGROUND" value="9C5D27" />
+            </value>
+        </option>
+        <option name="CSS_PROPERTY_VALUE">
+            <value>
+                <option name="FOREGROUND" value="448C27" />
+            </value>
+        </option>
+    </attributes>
+</scheme>

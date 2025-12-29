@@ -1,0 +1,77 @@
+{
+  "name": "Quiet Dark",
+  "dark": true,
+  "author": "Ema",
+  "editorScheme": "/theme/QuietDark.xml",
+  "colors": {
+    "background": "#363c50",
+    "foreground": "#eee7e7",
+    "backgroundColor": "#363c50"
+  },
+  "ui": {
+    "*": {
+      "background": "#363c50",
+      "foreground": "#eee7e7",
+      "borderColor": "#454a5e"
+    },
+    "ToolWindow": {
+      "background": "#33384d",
+      "Header": {
+        "background": "#292D3E",
+        "inactiveBackground": "#292D3E"
+      },
+      "HeaderTab": {
+        "background": "#33384d",
+        "selectedBackground": "#363c50",
+        "underlineColor": "#C4A8FF"
+      }
+    },
+    "Tree": {
+      "background": "#33384d",
+      "foreground": "#bbbbbb",
+      "selectionBackground": "#454a5e",
+      "selectionForeground": "#FFFFFF"
+    },
+    "List": {
+      "background": "#363c50",
+      "selectionBackground": "#454a5e",
+      "selectionForeground": "#FFFFFF"
+    },
+    "EditorPane": {
+      "background": "#363c50"
+    },
+    "StatusBar": {
+      "background": "#705697",
+      "foreground": "#ffffff",
+      "borderColor": "#705697"
+    },
+    "ProgressBar": {
+      "trackColor": "#363c50",
+      "progressColor": "#C4A8FF"
+    },
+    "Button": {
+      "background": "#705697",
+      "foreground": "#ffffff",
+      "startBackground": "#705697",
+      "endBackground": "#705697",
+      "startBorderColor": "#705697",
+      "endBorderColor": "#705697"
+    },
+    "TextField": {
+      "background": "#25282e",
+      "foreground": "#a598b8",
+      "caretForeground": "#d2c2f5"
+    },
+    "Component": {
+      "focusColor": "#705697",
+      "borderColor": "#705697"
+    }
+  },
+  "icons": {
+    "ColorPalette": {
+      "Checkbox.Background.Default": "#25282e",
+      "Checkbox.Background.Selected": "#C4A8FF",
+      "Checkbox.Foreground.Selected": "#ffffff"
+    }
+  }
+}
